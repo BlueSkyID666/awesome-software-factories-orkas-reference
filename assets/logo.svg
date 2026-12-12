@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Awesome Software Factories</title>
+  <rect x="3" y="3" width="122" height="122" rx="29" fill="#11253d" stroke="#52e1c2" stroke-width="3"/>
+  <path fill="#52e1c2" d="M21 98V57l31-19v19l30-19v19h6l2-30h14l3 30v41q0 5-5 5H26q-5 0-5-5Z"/>
+  <path fill="none" stroke="#11253d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="m49 70-11 9 11 9m30-18 11 9-11 9M68 67l-8 24"/>
+  <path fill="#ffbf52" d="M68 13q2 12 13 14-11 2-13 14-2-12-13-14 11-2 13-14"/>
+</svg>

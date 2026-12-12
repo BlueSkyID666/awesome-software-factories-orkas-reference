@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="96" alt="Awesome Software Factories logo">
+
 # Awesome Software Factories
 
 A curated list of projects, tools, and resources for building and running AI-assisted software factories.
