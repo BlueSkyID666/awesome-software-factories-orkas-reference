@@ -15,6 +15,7 @@ A curated list of projects, tools, and resources for building and running AI-ass
 ## Open Source
 
 - [GitHub Agentic Workflows](https://github.com/github/gh-aw) — Define AI-assisted workflows for tasks like issue triage and pull request review in GitHub Actions.
+- [Open Factory Spec](https://github.com/warpdotdev/open-factory-spec) — Define a software factory’s agents, workflows, and governance rules in Markdown and YAML.
 
 ## Paid Tools
 
